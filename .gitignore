@@ -1,0 +1,19 @@
+# Personal logs & automatic backups (NEVER commit user data)
+data/
+backups/
+*.backup.json
+worklog-data.json
+
+# Build outputs & downloaded SDK packages
+desktop/dist/
+desktop/sdk/
+*.exe
+*.zip
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
