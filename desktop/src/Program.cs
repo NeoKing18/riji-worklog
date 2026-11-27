@@ -19,8 +19,8 @@ using Microsoft.Web.WebView2.WinForms;
 [assembly: AssemblyCompany("Neo King")]
 [assembly: AssemblyProduct("日迹 · 每日工作日志")]
 [assembly: AssemblyCopyright("Copyright © Neo King")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
+[assembly: AssemblyFileVersion("1.2.0.0")]
 
 namespace NeoKingWorkLog
 {
@@ -434,7 +434,7 @@ namespace NeoKingWorkLog
             _storage = new StorageManager();
             _json = new JavaScriptSerializer { MaxJsonLength = int.MaxValue };
 
-            Text = "日迹 · 每日工作日志 - Neo King";
+            Text = "日迹 · 每日工作日志 v1.2.0 - Neo King";
             Width = 1280;
             Height = 820;
             MinimumSize = new Size(860, 560);
@@ -503,7 +503,7 @@ namespace NeoKingWorkLog
             _trayIcon = new NotifyIcon
             {
                 Icon = Icon ?? SystemIcons.Application,
-                Text = "日迹 · 每日工作日志 (Neo King) - Alt+J 秒开",
+                Text = "日迹 · 每日工作日志 v1.2.0 (Neo King) - Alt+J 秒开",
                 ContextMenuStrip = menu,
                 Visible = true
             };

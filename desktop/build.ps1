@@ -30,7 +30,7 @@ $appSrc = Join-Path $desktopRoot 'src\Program.cs'
 $setSrc = Join-Path $desktopRoot 'src\Setup.cs'
 $dist   = Join-Path $desktopRoot 'dist'
 $appExe = Join-Path $dist '日迹工作日志.exe'
-$setExe = Join-Path $dist '日迹工作日志_安装包_v1.1.exe'
+$setExe = Join-Path $dist '日迹工作日志_安装包_v1.2.exe'
 
 New-Item -ItemType Directory -Path $dist -Force | Out-Null
 

@@ -11,12 +11,12 @@ using System.Windows.Forms;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("日迹 · 每日工作日志 安装程序")]
-[assembly: AssemblyDescription("日迹 · 每日工作日志 v1.1 Windows 安装包 - Developed by Neo King")]
+[assembly: AssemblyDescription("日迹 · 每日工作日志 v1.2.0 Windows 安装包 - Developed by Neo King")]
 [assembly: AssemblyCompany("Neo King")]
 [assembly: AssemblyProduct("日迹 · 每日工作日志")]
 [assembly: AssemblyCopyright("Copyright © Neo King")]
-[assembly: AssemblyVersion("1.1.0.0")]
-[assembly: AssemblyFileVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
+[assembly: AssemblyFileVersion("1.2.0.0")]
 
 namespace NeoKingWorkLogSetup
 {
@@ -66,7 +66,7 @@ namespace NeoKingWorkLogSetup
         public const string AppDisplayName = "日迹 · 每日工作日志";
         public const string AppShortName = "日迹工作日志";
         public const string AppExeName = "日迹工作日志.exe";
-        public const string AppVersion = "1.1.0";
+        public const string AppVersion = "1.2.0";
         public const string Publisher = "Neo King";
         public const string RegUninstallPath = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\NeoKingWorkLog";
         public const string RegRunPath = @"Software\Microsoft\Windows\CurrentVersion\Run";
@@ -261,7 +261,7 @@ namespace NeoKingWorkLogSetup
 
         public SetupForm()
         {
-            Text = "安装向导 · 日迹 每日工作日志 v1.1";
+            Text = "安装向导 · 日迹 每日工作日志 v1.2.0";
             ClientSize = new Size(572, 444);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -335,7 +335,7 @@ namespace NeoKingWorkLogSetup
             };
             var lblSub = new Label
             {
-                Text = "版本 v1.1   |   纯本地离线 · 自动存盘与每日快照备份",
+                Text = "版本 v1.2.0   |   纯本地离线 · 自动存盘与每日快照备份",
                 Font = new Font("Microsoft YaHei UI", 9f),
                 ForeColor = Color.FromArgb(219, 234, 254),
                 BackColor = Color.Transparent,
